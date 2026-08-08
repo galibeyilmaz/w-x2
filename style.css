@@ -175,9 +175,7 @@ footer{
 }
 
 }
-/* ========================= */
-/* LOCATIONS PAGE */
-/* ========================= */
+ /* LOCATIONS PAGE */
 
 .locations-page{
     max-width:1000px;
@@ -281,13 +279,9 @@ footer{
     border:none;
 
 }
-/* ===========================
-   COLLECTIONS PAGE
-=========================== */
+/* COLLECTIONS PAGE */
 
-/* =====================================================
-   FILTER SIDEBAR
-   ===================================================== */
+/* FILTER SIDEBAR */
 
 .filter-sidebar {
     padding-right: 35px;
@@ -364,9 +358,7 @@ footer{
 }
 
 
-/* =====================================================
-   PRICE SLIDER
-   ===================================================== */
+/* PRICE SLIDER */
 
 .price-slider {
     position: relative;
@@ -461,9 +453,7 @@ footer{
 }
 
 
-/* =====================================================
-   COLOR
-   ===================================================== */
+/* COLOR */
 
 .color-option {
     display: flex;
@@ -495,11 +485,7 @@ footer{
 }
 
 
-/* =====================================================
-   PRODUCT CARDS
-   IMPORTANT:
-   FILTER CARD CSS WILL NOT AFFECT PRODUCTS
-   ===================================================== */
+/* PRODUCT CARDS */
 
 #accordion .card {
     border: none;
@@ -521,9 +507,7 @@ footer{
 }
 
 
-/* =====================================================
-   RESPONSIVE
-   ===================================================== */
+/*RESPONSIVE */
 
 @media (max-width: 991px) {
 
